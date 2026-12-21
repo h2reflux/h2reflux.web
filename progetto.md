@@ -35,4 +35,4 @@ L'AOP innovativo ha già dimostrato un'efficienza fino all'80% di rimozione del 
 
 ## Finanziamento
 
-H2REFLUX (ID MI_ERE_00271) è stato ammesso a contributo dal **Ministero dell'Ambiente e della Sicurezza Energetica** nell'ambito dell'iniziativa *Mission Innovation 2.0* – area strategica "Elettrolizzatori e reti" (Decreto direttoriale n. 432 del 04.11.2025), con un contributo ammissibile di **€ 462.600**. Le attività sono da completare entro il 31/12/2026, salvo proroghe.
+H2REFLUX (ID MI_ERE_00271) è stato ammesso a contributo dal **Ministero dell'Ambiente e della Sicurezza Energetica** nell'ambito dell'iniziativa *Mission Innovation 2.0* – area strategica "Elettrolizzatori e reti" (Decreto direttoriale n. 432 del 04.11.2025), con un contributo ammissibile di **€ 596.600**.
