@@ -1,0 +1,22 @@
+title: H2REFLUX
+description: Idrogeno verde da acque reflue — progetto Mission Innovation 2.0 (MASE)
+lang: it
+# baseurl/url li imposta GitHub Pages in automatico. In locale: bundle exec jekyll serve
+
+collections:
+  eventi:
+    output: true
+    permalink: /eventi/:path/
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+
+nav:
+  - { title: Home, url: / }
+  - { title: Progetto, url: /progetto/ }
+  - { title: Partner, url: /partner/ }
+  - { title: News, url: /news/ }
+  - { title: Eventi, url: /eventi/ }
+
+exclude: [src_material, README.md]

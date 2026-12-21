@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  <link rel="icon" href="{{ '/assets/img/logo.jpg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/logo.jpg' | relative_url }}" alt="Logo H2REFLUX"> H2REFLUX</a>
+      <nav>
+        {% for item in site.nav %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {% if page.collection %}
+      <p class="meta">{{ page.date | date: "%d/%m/%Y" }}{% if page.luogo %} · {{ page.luogo }}{% endif %}</p>
+    {% endif %}
+    {% if page.title and page.hide_title != true %}<h1>{{ page.title }}</h1>{% endif %}
+    {{ content }}
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Progetto <strong>H2REFLUX</strong> (ID MI_ERE_00271) finanziato dal Ministero dell'Ambiente e della Sicurezza Energetica nell'ambito dell'iniziativa <em>Mission Innovation 2.0</em> – Avviso ERE n. 129 del 03.04.2025, area strategica "Elettrolizzatori e reti".</p>
+      <p>CUP: Farm S.r.l. F83D25007470008 · CERSITES – Sapienza Università di Roma F23C25001140001</p>
+    </div>
+  </footer>
+</body>
+</html>
